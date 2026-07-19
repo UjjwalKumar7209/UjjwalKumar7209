@@ -44,7 +44,7 @@
 
 ## 🏆 Achievements
 
-- ✅ 550+ DSA problems solved (LeetCode, GFG, CodeStudio)
+- ✅ 600+ DSA problems solved (LeetCode, GFG, CodeStudio)
 - ✅ 330+ problems on LeetCode
 
 ---
@@ -56,6 +56,3 @@
 - 🧠 [LeetCode](https://leetcode.com/u/_ujjwallk/)
 - 🏁 [Codeforces](https://codeforces.com/profile/get_back_star1)
 
----
-
-⭐ *Focused on mastering problem solving and building clean, scalable software.*
