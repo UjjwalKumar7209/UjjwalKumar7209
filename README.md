@@ -44,8 +44,8 @@
 
 ## 🏆 Achievements
 
-- ✅ 700+ DSA problems solved (LeetCode, GFG, CodeStudio)
-- ✅ 420+ problems on LeetCode
+- ✅ 800+ DSA problems solved (LeetCode, GFG, CodeStudio)
+- ✅ 500+ problems on LeetCode
 
 ---
 
